@@ -2,7 +2,7 @@
 title: "UFC323"
 description: "De Ridder vs. Allen"
 pubDate: "Oct 13 2025"
-heroImage: "/blog-placeholder-3.jpg"
+heroImage: "/ufcderiddervsallen.jpg"
 ---
 
 # 🥋 UFC Fight Night: De Ridder vs. Allen
