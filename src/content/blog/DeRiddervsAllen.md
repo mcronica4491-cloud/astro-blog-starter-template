@@ -1,5 +1,5 @@
 ---
-title: "UFC323"
+title: "UFC Fight Night"
 description: "De Ridder vs. Allen"
 pubDate: "Oct 13 2025"
 heroImage: "/ufcderiddervsallen.jpg"
